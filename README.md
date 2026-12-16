@@ -2,13 +2,13 @@
 
   <!-- 1. Typing Animation -->
   <a href="https://github.com/MarkDev1212">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Markos+Abebe;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Eyobs+Tsegaw;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
   
- <img src="./Images/my_avatar.gif?v=1" width="500" alt="Markos Door Animation" />
+ <img src="./Images/my_avatar.gif?v=1" width="500" alt="Eyob Door Animation" />
   <br/><br/>
 
   <!-- 3. Subtitle & Social Links -->
