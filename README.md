@@ -1,27 +1,26 @@
 <div align="center">
 
   <!-- 1. Typing Animation -->
-  <a href="https://github.com/MarkDev1212">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Eyobs+Tsegaw;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
+  <a href="https://github.com/eyoba2130">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=9ACD32&center=true&vCenter=true&width=600&lines=Hi+There+I+am+Eyob+Tsegaw;Full+Stack+Software+Developer;Building+Digital+Solutions" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
-  
- <img src="./Images/my_avatar.gif?v=1" width="500" alt="Eyob Door Animation" />
+  <img src="./Images/my_avatar.gif?v=1" width="500" alt="Eyob Door Animation" />
   <br/><br/>
 
   <!-- 3. Subtitle & Social Links -->
   <p><i>Building clean, production-ready applications with modern technologies.</i></p>
 
-<p>
-  <a href="https://www.linkedin.com/in/markos-abebe-b34434456"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:markabt1221@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://markos-abebe.netlify.app/"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
-</p>
+  <p>
+    <a href="https://www.linkedin.com/in/your-linkedin-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://your-website-link.com"><img src="https://img.shields.io/badge/Website-252F3F?style=for-the-badge&logo=World&logoColor=white" alt="Website" /></a>
+  </p>
 
-   <p>
-    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMarkDev1212&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
+  <p>
+    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Feyoba2130&label=PROFILE%20VIEWS&countColor=%2358a6ff&style=for-the-badge" alt="Profile Views" />
   </p>
 
 </div>
@@ -31,7 +30,7 @@
 ## 👨‍💻 About Me
 I am a Computer Science student, **Full-Stack Software Developer**, and freelancer focused on building user-friendly and scalable web and mobile applications. I constantly strive to improve my skills and build tools that solve real-world business problems.
 
-- 🔭 **Current Focus:** Flutter, React Native, Next.js, and Full-Stack Web Development.
+- 🔭 **Current Focus:** AI-Powered Full-Stack Web Development.
 - 🌱 **Learning:** Advanced System Design and Modern Software Architecture.
 - 💡 **Core Strengths:** End-to-end development, clean UI/UX, and creating real-world digital solutions.
 
@@ -62,27 +61,37 @@ I am a Computer Science student, **Full-Stack Software Developer**, and freelanc
 
 ## 🚀 Featured Projects
 
-### 1. [Smart Attendance System](https://github.com/MarkDev1212/smart-attendance-syatem)
-> An automated attendance tracking system designed for educational institutions and management.
-- **Tech Stack:** PHP • MySQL • HTML/CSS
-- 🔗 [View Repository](https://github.com/MarkDev1212/smart-attendance-syatem)
+### 1. [PharmaHub B2B](https://github.com/eyoba2130/Pharmahub_b2b)
+> A B2B pharmacy platform built to streamline pharmaceutical ordering and business workflows[cite: 3].
+- **Tech Stack:** JavaScript • Web Stack
+- 🔗 [View Repository](https://github.com/eyoba2130/Pharmahub_b2b)
 
-### 2. [Academic Staff Satisfaction Survey System](https://github.com/MarkDev1212/Academic-Staff-Satisfaction-Survey-System)
-> A web-based survey system to collect, analyze, and report satisfaction metrics for academic staff.
-- **Tech Stack:** PHP • MySQL • Bootstrap
-- 🔗 [View Repository](https://github.com/MarkDev1212/Academic-Staff-Satisfaction-Survey-System)
+### 2. [Pharmacy Management System](https://github.com/eyoba2130/Pharmacy_Management_System)
+> A management system designed to organize pharmacy operations, inventory, and records[cite: 4].
+- **Tech Stack:** JavaScript • Web Stack
+- 🔗 [View Repository](https://github.com/eyoba2130/Pharmacy_Management_System)
 
-### 3. [Apple Home Page Clone](https://github.com/MarkDev1212/Apple_Home_page_clone-project)
-> A responsive pixel-perfect clone of the official Apple website homepage.
-- **Tech Stack:** HTML • CSS • JavaScript
-- 🔗 [View Repository](https://github.com/MarkDev1212/Apple_Home_page_clone-project)
+### 3. [Amazon Clone](https://github.com/eyoba2130/Amazone_clone)
+> An e-commerce storefront clone featuring product listings, cart interactions, and responsive UI[cite: 4].
+- **Tech Stack:** JavaScript • HTML/CSS
+- 🔗 [View Repository](https://github.com/eyoba2130/Amazone_clone)
+
+### 4. [Adidas Storefront](https://github.com/eyoba2130/Adidas)
+> A modern athletic brand web project built with interactive UI components[cite: 4].
+- **Tech Stack:** JavaScript • HTML/CSS
+- 🔗 [View Repository](https://github.com/eyoba2130/Adidas)
+
+### 5. [My Learning Journey](https://github.com/eyoba2130/my-learning-journey)
+> A collection of hands-on full-stack and web development practice projects[cite: 3].
+- **Tech Stack:** JavaScript • Full-Stack Practice
+- 🔗 [View Repository](https://github.com/eyoba2130/my-learning-journey)
 
 ---
 
 ## 🐍 My Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MarkDev1212/MarkDev1212/output/github-snake-dark.svg" alt="GitHub Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/eyoba2130/eyoba2130/output/github-snake-dark.svg" alt="GitHub Snake" width="100%" />
 </div>
 
 ---
@@ -90,6 +99,6 @@ I am a Computer Science student, **Full-Stack Software Developer**, and freelanc
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MarkDev1212&show_icons=true&theme=tokyonight&v=2" alt="MarkDev1212's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MarkDev1212&theme=tokyonight" alt="MarkDev1212's GitHub Streak" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=eyoba2130&show_icons=true&theme=tokyonight&v=2" alt="eyoba2130's GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=eyoba2130&theme=tokyonight" alt="eyoba2130's GitHub Streak" width="48%" />
 </div>
